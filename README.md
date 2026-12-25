@@ -1,15 +1,18 @@
 # FR Basketball: playtest
 
-A streetball game for Meta Quest 3. This is an early build, one evening court, free play. Built by one person, so your feedback really changes the game.
+A streetball game for Meta Quest 3. This is an early build: three courts, free play. Built by one person, so your feedback really changes the game.
 
 **[Download the APK](../../releases/latest)** · [Инструкция на русском](#на-русском)
 
 ## What to try
 
 - **Three ways to hold the ball.** Palm, fingertips and death grip all shoot, dribble and dunk differently. The ball is not glued to one button.
+- **Three courts.** An evening street court, an indoor gym with two hoops and a sunny backyard.
+- **Lay-ups.** Reverse, double clutch, off the glass, with english from your wrist. They were rebuilt for this build.
 - **Dunk and hang on the rim.** The rim bends under your weight, you swing, you can pull yourself up. Let go and it snaps back.
 - **Jump with your arms.** The harder you swing, the higher you go.
 - **Spin matters.** Your wrist and fingers put real spin on the ball, and it changes the flight and the bounce off the glass.
+- **Record clips inside the game.** Fisheye video goes straight to your headset gallery.
 - **Chain net and glass board** that sound different depending on how hard you hit them.
 - **Wardrobe.** Hoodies, chains, masks, headphones, sneakers. Check yourself in the mirror by the locker.
 
@@ -22,6 +25,8 @@ You need a Quest 3, a USB-C cable and a computer.
 3. Connect the headset, put it on and allow USB debugging.
 4. Drag the APK into Meta Quest Developer Hub or SideQuest.
 5. In the headset: Library → Unknown Sources → FR Basketball.
+
+Already have Playtest 1? Install this one over it.
 
 Clear about 2 × 2 m around you. You will swing your arms.
 
@@ -40,17 +45,24 @@ Clear about 2 × 2 m around you. You will swing your arms.
 | Hang | keep **grip + trigger** held after the dunk |
 | Ball back to hand | **B** or **Y** |
 | Wardrobe | **Menu** button on the left controller, pick with the right one |
-| Hide the debug panel | click the **left stick** |
+| Hide or show the debug panel | click the **left stick** |
+| Change the court | debug panel open: **right stick** up/down to the **Court** row, left/right to pick, click to load |
+| Record a clip | debug panel hidden: click the **right stick** to start, click again to stop |
+| Delete a bad clip | while the video is being made: click the **right stick**, then **right** again to delete or **left** to keep |
+
+After you stop a clip the game pauses and builds the video. Keep the headset on until it says the clip is saved. Clips are in `Movies/FR Basketball`, up to 5 minutes each.
 
 ## What I want to know
 
 1. Dunking and hanging: easy or annoying?
 2. Which grip feels best for shooting? Which one feels off?
 3. Any motion sickness, and when?
-4. Any stutter, and where were you on the court?
-5. The one thing you would fix first.
+4. Any stutter, on which court, and where were you standing?
+5. Lay-ups: do they go where you meant?
+6. Clips: did recording and saving work?
+7. The one thing you would fix first.
 
-Send it to me on TikTok, a screen recording helps a lot. Lay-ups are being reworked next, so they still feel rough.
+Send it to me on TikTok, a clip helps a lot.
 
 ## Rules
 
@@ -60,14 +72,17 @@ Send it to me on TikTok, a screen recording helps a lot. Lay-ups are being rewor
 
 ## На русском
 
-Уличный баскетбол для Meta Quest 3. Ранняя сборка: один вечерний корт, свободная игра.
+Уличный баскетбол для Meta Quest 3. Ранняя сборка: три площадки, свободная игра.
 
 **Что попробовать**
 
 - **Три хвата мяча.** Ладонь, кончики пальцев и death grip по-разному бросают, ведут и забивают.
+- **Три площадки.** Вечерний уличный корт, крытый зал с двумя кольцами и солнечный двор.
+- **Лэйапы.** Реверс, дабл-клатч, от щита, с подкруткой кистью. В этой сборке они переделаны.
 - **Данк и висение на кольце.** Обод гнётся под весом, на нём можно раскачаться и подтянуться.
 - **Прыжок взмахом рук.** Чем резче взмах, тем выше прыжок.
 - **Вращение мяча.** Кисть и пальцы закручивают мяч, это меняет полёт и отскок от щита.
+- **Запись клипов прямо в игре.** Видео с рыбьим глазом сразу попадает в галерею шлема.
 - **Сетка из цепи и стеклянный щит** звучат по-разному в зависимости от силы удара.
 - **Гардероб.** Худи, цепи, маски, наушники, кроссовки. Зеркало стоит у шкафчика.
 
@@ -78,6 +93,8 @@ Send it to me on TikTok, a screen recording helps a lot. Lay-ups are being rewor
 3. Подключи шлем, надень его и разреши отладку по USB.
 4. Перетащи APK в Meta Quest Developer Hub или SideQuest.
 5. В шлеме: Библиотека → Неизвестные источники → FR Basketball.
+
+Если уже стоит Playtest 1, ставь эту сборку поверх.
 
 Освободи вокруг себя примерно 2 × 2 м, руками придётся махать.
 
@@ -96,8 +113,13 @@ Send it to me on TikTok, a screen recording helps a lot. Lay-ups are being rewor
 | Висеть на кольце | после данка не отпускать **grip + trigger** |
 | Вернуть мяч в руку | **B** или **Y** |
 | Гардероб | **Menu** на левом контроллере, выбор правым |
-| Убрать отладочную панель | нажать **левый стик** |
+| Убрать или вернуть отладочную панель | нажать **левый стик** |
+| Сменить площадку | панель открыта: **правый стик** вверх-вниз до строки **Court**, влево-вправо выбрать, нажать |
+| Записать клип | панель скрыта: нажать **правый стик**, ещё раз, чтобы остановить |
+| Удалить неудачный клип | пока собирается видео: нажать **правый стик**, потом **правый** ещё раз (удалить) или **левый** (оставить) |
 
-**Что рассказать после игры:** легко ли забивать данки и висеть, какой хват удобнее, а какой нет, не укачивало ли, где тормозило и что исправить первым. Пиши в TikTok, запись экрана очень поможет. Lay-up сейчас сырой, его переделываем следующим.
+После остановки клипа игра встаёт на паузу и собирает видео. Не снимай шлем, пока не появится надпись, что клип сохранён. Клипы лежат в `Movies/FR Basketball`, каждый до 5 минут.
+
+**Что рассказать после игры:** легко ли забивать данки и висеть, какой хват удобнее, а какой нет, летят ли лэйапы туда, куда хотел, сохраняются ли клипы, не укачивало ли, где и на какой площадке тормозило и что исправить первым. Пиши в TikTok, клип очень поможет.
 
 © 2026 deadeye. Все права защищены. Сборка только для теста: не перезаливай, не продавай, не изменяй и не выдавай за свою. Снимать и выкладывать геймплей можно, только не убирай водяной знак.
