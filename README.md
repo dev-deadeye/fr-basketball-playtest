@@ -27,7 +27,7 @@ A streetball game for Meta Quest 3. This is an early build: three courts, free p
 >
 > Meta allows Developer Mode only for accounts 18 and older.
 
-You need a Quest 3, a USB-C cable and a computer.
+You need a Quest 3, a USB-C cable and a computer. [No computer?](#no-computer)
 
 > **On Quest 2?** You can play, but the game is made for Quest 3 and hasn't been tested on Quest 2. Expect lag and stutters. **If they make you feel sick or dizzy, you must stop playing immediately** and take the headset off.
 
@@ -42,6 +42,32 @@ You need a Quest 3, a USB-C cable and a computer.
 **Don't want SideQuest?** Use Meta's own app, Meta VR Developer Hub ([Windows](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-windows/), [Mac](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-mac/)). Log in with the same Meta account, open **Device Manager** and drag the APK onto the window.
 
 **Headset not showing up?** Put it on and look for the USB debugging question. Then try another USB port or cable: some cables only charge.
+
+### No computer?
+
+**Developer Mode must be ON here too** (see above), you can set it up from your phone. The file is about 770 MB, so use Wi-Fi and keep 2–3 GB free on the headset.
+
+**From an Android phone (try this first).** You need a USB-C to USB-C cable that can transfer data.
+
+1. On the phone, download `FRBasketball-playtest.apk` from [Releases](../../releases/latest). Leave it in the **Download** folder.
+2. Install **[Bugjaeger](https://play.google.com/store/apps/details?id=eu.sisik.hackendebug)** from Google Play. It's free.
+3. Open Bugjaeger and connect the phone to the headset with the cable. Let the app use the USB device.
+4. Put the headset on and allow USB debugging (**Always allow from this computer**).
+5. In Bugjaeger, open the **Packages** tab first, then tap the **plus** button at the top. Take the first option and pick the APK.
+6. Wait until it's done. In the headset: Library → Unknown Sources → FR Basketball.
+
+Phone doesn't see the headset? Try another cable, and look for an **OTG** switch in the phone settings.
+
+**Right on the headset (or if you have an iPhone).** This may not work on every headset: Meta sometimes blocks apps that can install files.
+
+1. In the headset browser, open `github.com/dev-deadeye/fr-basketball-playtest/releases` and download the APK.
+2. Get **AnExplorer** from the Meta Horizon Store on the headset.
+3. Open AnExplorer, allow access to files, go to **Download** and tap the APK. The system **Files** app opens, tap the APK there again.
+4. Confirm the install. Then Library → Unknown Sources → FR Basketball.
+
+If the install window is blank or never shows up, use the phone or a friend's computer.
+
+### Updating
 
 Have Playtest 1, 2 or 3? Uninstall it first, the new one won't install over it. Saved fits and settings reset, your clips stay in the gallery.
 
@@ -121,7 +147,7 @@ Send it to me on TikTok, a clip helps a lot.
 >
 > Meta даёт включить этот режим только с 18 лет.
 
-**Установка.** Нужны Quest 3, кабель USB-C и компьютер.
+**Установка.** Нужны Quest 3, кабель USB-C и компьютер. [Нет компьютера?](#нет-компьютера)
 
 > **У тебя Quest 2?** Играть можно, но игра сделана для Quest 3 и на Quest 2 не проверялась. Возможны лаги и статтеры. **Если от них становится плохо или кружится голова, ты обязан немедленно прекратить игру** и снять шлем.
 
@@ -136,6 +162,32 @@ Send it to me on TikTok, a clip helps a lot.
 **Не хочешь SideQuest?** Есть программа от самой Meta, Meta VR Developer Hub ([Windows](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-windows/), [Mac](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-mac/)). Войди в тот же аккаунт Meta, открой **Device Manager** и перетащи APK в окно.
 
 **Шлем не виден?** Надень его и поищи вопрос про отладку по USB. Потом попробуй другой порт или кабель: некоторые кабели только заряжают.
+
+### Нет компьютера?
+
+**Режим разработчика нужен и здесь** (см. выше), всё для него можно сделать с телефона. Файл весит около 770 МБ, поэтому качай по Wi-Fi и оставь на шлеме 2–3 ГБ свободного места.
+
+**С телефона на Android (начни с этого).** Нужен кабель USB-C — USB-C, который передаёт данные.
+
+1. Скачай на телефон `FRBasketball-playtest.apk` из [Releases](../../releases/latest). Оставь его в папке **Download** (Загрузки).
+2. Установи **[Bugjaeger](https://play.google.com/store/apps/details?id=eu.sisik.hackendebug)** из Google Play. Это бесплатно.
+3. Открой Bugjaeger и соедини телефон со шлемом кабелем. Разреши приложению доступ к USB-устройству.
+4. Надень шлем и разреши отладку по USB (**Всегда разрешать с этого компьютера**).
+5. В Bugjaeger сначала открой вкладку **Packages**, потом нажми **плюс** вверху. Выбери первый вариант и укажи APK.
+6. Дождись окончания. В шлеме: Библиотека → Неизвестные источники → FR Basketball.
+
+Телефон не видит шлем? Попробуй другой кабель и поищи в настройках телефона переключатель **OTG**.
+
+**Прямо со шлема (или если у тебя iPhone).** Может сработать не у всех: Meta иногда закрывает приложениям установку файлов.
+
+1. В браузере шлема открой `github.com/dev-deadeye/fr-basketball-playtest/releases` и скачай APK.
+2. Установи на шлем **AnExplorer** из магазина Meta Horizon Store.
+3. Открой AnExplorer, разреши доступ к файлам, зайди в **Download** и нажми на APK. Откроется системное приложение **Files** (Файлы), нажми на APK ещё раз там.
+4. Подтверди установку. Дальше Библиотека → Неизвестные источники → FR Basketball.
+
+Если окно установки пустое или не появляется, ставь с телефона или с компьютера друга.
+
+### Обновление
 
 Стоит Playtest 1, 2 или 3? Сначала удали её, поверх новая не встанет. Сохранённые образы и настройки сбросятся, клипы в галерее останутся.
 
