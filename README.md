@@ -18,11 +18,20 @@ A streetball game for Meta Quest 3. This is an early build: three courts, free p
 
 ## Install
 
+> [!IMPORTANT]
+> ## ❗ DEVELOPER MODE MUST BE ON ❗
+> **The game will not install without it.** You do this once:
+> 1. Log in with your Meta account and [create an organization](https://developers.meta.com/vr/manage/organizations/create/). It's free, any name works.
+> 2. [Verify your account](https://developers.meta.com/vr/manage/verify/) with a phone number or a payment card.
+> 3. In the **Meta Horizon** phone app: tap the headset icon → your headset → **Headset Settings** → **Developer Mode** → turn it **ON**.
+>
+> Meta allows Developer Mode only for accounts 18 and older.
+
 You need a Quest 3, a USB-C cable and a computer.
 
 > **On Quest 2?** You can play, but the game is made for Quest 3 and hasn't been tested on Quest 2. Expect lag and stutters. **If they make you feel sick or dizzy, you must stop playing immediately** and take the headset off.
 
-1. Turn on Developer Mode for your headset in the Meta Horizon phone app (headset settings). Meta asks for a free developer account first.
+1. **Check that Developer Mode is ON** (see above).
 2. Download `FRBasketball-playtest.apk` from [Releases](../../releases/latest).
 3. Connect the headset, put it on and allow USB debugging.
 4. Drag the APK into Meta Quest Developer Hub or SideQuest.
@@ -97,11 +106,20 @@ Send it to me on TikTok, a clip helps a lot.
 - **Сетка из цепи и стеклянный щит** звучат по-разному в зависимости от силы удара.
 - **Свой игрок.** Три телосложения, татуировки, домашняя и выездная форма 20 команд, пуховики, шапки, маски, очки. Две новые пары обуви, у каждой пять расцветок. Можно играть и без футболки. Зеркало стоит у шкафчика.
 
+> [!IMPORTANT]
+> ## ❗ РЕЖИМ РАЗРАБОТЧИКА ДОЛЖЕН БЫТЬ ВКЛЮЧЁН ❗
+> **Без него игра не установится.** Это делается один раз:
+> 1. Войди в свой аккаунт Meta и [создай организацию](https://developers.meta.com/vr/manage/organizations/create/). Это бесплатно, название любое.
+> 2. [Подтверди аккаунт](https://developers.meta.com/vr/manage/verify/) номером телефона или банковской картой.
+> 3. В приложении **Meta Horizon** на телефоне: значок шлема → твой шлем → **Headset Settings** (настройки шлема) → **Developer Mode** (режим разработчика) → **включи**.
+>
+> Meta даёт включить этот режим только с 18 лет.
+
 **Установка.** Нужны Quest 3, кабель USB-C и компьютер.
 
 > **У тебя Quest 2?** Играть можно, но игра сделана для Quest 3 и на Quest 2 не проверялась. Возможны лаги и статтеры. **Если от них становится плохо или кружится голова, ты обязан немедленно прекратить игру** и снять шлем.
 
-1. Включи режим разработчика в приложении Meta Horizon на телефоне (настройки шлема). Meta сначала попросит бесплатный аккаунт разработчика.
+1. **Проверь, что режим разработчика включён** (см. выше).
 2. Скачай `FRBasketball-playtest.apk` из [Releases](../../releases/latest).
 3. Подключи шлем, надень его и разреши отладку по USB.
 4. Перетащи APK в Meta Quest Developer Hub или SideQuest.
