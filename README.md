@@ -26,7 +26,13 @@ You need a Quest 3, a USB-C cable and a computer.
 4. Drag the APK into Meta Quest Developer Hub or SideQuest.
 5. In the headset: Library → Unknown Sources → FR Basketball.
 
-Already have an older playtest? Install this one over it.
+Have Playtest 1, 2 or 3? Uninstall it first, the new one won't install over it. Saved fits and settings reset, your clips stay in the gallery.
+
+## Get your code
+
+The playtest is invite only. On first launch the game shows a 4-character number. Send it to me on TikTok and I'll send you a 6-digit code. You enter it once and it works only on that headset.
+
+You need Wi-Fi for the first launch. After that the game runs offline for up to 3 days at a time. To check access, the game sends me your headset model and an anonymous ID made from it.
 
 Clear about 2 × 2 m around you. You will swing your arms.
 
@@ -44,7 +50,7 @@ Clear about 2 × 2 m around you. You will swing your arms.
 | Dunk | bring the ball down over the rim |
 | Hang | keep **grip + trigger** held after the dunk |
 | Ball back to hand | **B** or **Y** |
-| Wardrobe | **Menu** button on the left controller, pick with the right one |
+| Settings and wardrobe | **Menu** button on the left controller, pick with the right one. Settings has motion comfort, jump without swinging and sound |
 | Hide or show the debug panel | click the **left stick** |
 | Change the court | debug panel open: **right stick** up/down to the **Court** row, left/right to pick, click to load |
 | Record a clip | debug panel hidden: click the **right stick** to start, click again to stop |
@@ -95,7 +101,9 @@ Send it to me on TikTok, a clip helps a lot.
 4. Перетащи APK в Meta Quest Developer Hub или SideQuest.
 5. В шлеме: Библиотека → Неизвестные источники → FR Basketball.
 
-Если уже стоит старая сборка, ставь эту поверх.
+Стоит Playtest 1, 2 или 3? Сначала удали её, поверх новая не встанет. Сохранённые образы и настройки сбросятся, клипы в галерее останутся.
+
+**Код доступа.** Тест закрытый. При первом запуске игра покажет номер из 4 знаков. Пришли его мне в TikTok, и я дам код из 6 цифр. Он вводится один раз и работает только на этом шлеме. Для первого запуска нужен Wi-Fi, потом без интернета можно играть до 3 дней подряд. Для проверки доступа игра отправляет мне модель шлема и его обезличенный номер.
 
 Освободи вокруг себя примерно 2 × 2 м, руками придётся махать.
 
@@ -113,7 +121,7 @@ Send it to me on TikTok, a clip helps a lot.
 | Данк | опустить мяч в кольцо сверху |
 | Висеть на кольце | после данка не отпускать **grip + trigger** |
 | Вернуть мяч в руку | **B** или **Y** |
-| Гардероб | **Menu** на левом контроллере, выбор правым |
+| Настройки и гардероб | **Menu** на левом контроллере, выбор правым. В настройках укачивание, прыжок без взмаха и звук |
 | Убрать или вернуть отладочную панель | нажать **левый стик** |
 | Сменить площадку | панель открыта: **правый стик** вверх-вниз до строки **Court**, влево-вправо выбрать, нажать |
 | Записать клип | панель скрыта: нажать **правый стик**, ещё раз, чтобы остановить |
