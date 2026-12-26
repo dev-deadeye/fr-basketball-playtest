@@ -33,9 +33,15 @@ You need a Quest 3, a USB-C cable and a computer.
 
 1. **Check that Developer Mode is ON** (see above).
 2. Download `FRBasketball-playtest.apk` from [Releases](../../releases/latest).
-3. Connect the headset, put it on and allow USB debugging.
-4. Drag the APK into Meta Quest Developer Hub or SideQuest.
-5. In the headset: Library → Unknown Sources → FR Basketball.
+3. Install **[SideQuest](https://sidequestvr.com/setup-howto)** on your computer. Take the **Advanced Installer**, the Easy one can't install files from your computer.
+4. Connect the headset with the cable, put it on and allow USB debugging (**Always allow from this computer**).
+5. Open SideQuest. The dot in the top left corner should be **green**, that means the headset is connected.
+6. Drag the APK onto the SideQuest window, or click **Install APK file from folder** at the top and pick it. The file is big, so wait until it says it's done.
+7. In the headset: Library → Unknown Sources → FR Basketball.
+
+**Don't want SideQuest?** Use Meta's own app, Meta VR Developer Hub ([Windows](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-windows/), [Mac](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-mac/)). Log in with the same Meta account, open **Device Manager** and drag the APK onto the window.
+
+**Headset not showing up?** Put it on and look for the USB debugging question. Then try another USB port or cable: some cables only charge.
 
 Have Playtest 1, 2 or 3? Uninstall it first, the new one won't install over it. Saved fits and settings reset, your clips stay in the gallery.
 
@@ -121,9 +127,15 @@ Send it to me on TikTok, a clip helps a lot.
 
 1. **Проверь, что режим разработчика включён** (см. выше).
 2. Скачай `FRBasketball-playtest.apk` из [Releases](../../releases/latest).
-3. Подключи шлем, надень его и разреши отладку по USB.
-4. Перетащи APK в Meta Quest Developer Hub или SideQuest.
-5. В шлеме: Библиотека → Неизвестные источники → FR Basketball.
+3. Установи на компьютер **[SideQuest](https://sidequestvr.com/setup-howto)**. Нужен **Advanced Installer**: Easy не умеет ставить файлы с компьютера.
+4. Подключи шлем кабелем, надень его и разреши отладку по USB (**Всегда разрешать с этого компьютера**).
+5. Открой SideQuest. Точка в левом верхнем углу должна быть **зелёной**, значит, шлем подключён.
+6. Перетащи APK в окно SideQuest или нажми сверху **Install APK file from folder** и выбери файл. Он большой, дождись сообщения, что всё готово.
+7. В шлеме: Библиотека → Неизвестные источники → FR Basketball.
+
+**Не хочешь SideQuest?** Есть программа от самой Meta, Meta VR Developer Hub ([Windows](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-windows/), [Mac](https://developers.meta.com/vr/downloads/package/meta-vr-developer-hub-for-mac/)). Войди в тот же аккаунт Meta, открой **Device Manager** и перетащи APK в окно.
+
+**Шлем не виден?** Надень его и поищи вопрос про отладку по USB. Потом попробуй другой порт или кабель: некоторые кабели только заряжают.
 
 Стоит Playtest 1, 2 или 3? Сначала удали её, поверх новая не встанет. Сохранённые образы и настройки сбросятся, клипы в галерее останутся.
 
