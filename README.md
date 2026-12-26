@@ -14,7 +14,7 @@ A streetball game for Meta Quest 3. This is an early build: three courts, free p
 - **Spin matters.** Your wrist and fingers put real spin on the ball, and it changes the flight and the bounce off the glass.
 - **Record clips inside the game.** Fisheye video goes straight to your headset gallery.
 - **Chain net and glass board** that sound different depending on how hard you hit them.
-- **Wardrobe.** Hoodies, chains, masks, headphones, sneakers. Check yourself in the mirror by the locker.
+- **Build your player.** Three body types, tattoos, home and away kits for 20 teams, puffer jackets, hats, masks, glasses. Two new pairs of shoes in five colors each. Go shirtless if you want. Check yourself in the mirror by the locker.
 
 ## Install
 
@@ -26,7 +26,7 @@ You need a Quest 3, a USB-C cable and a computer.
 4. Drag the APK into Meta Quest Developer Hub or SideQuest.
 5. In the headset: Library → Unknown Sources → FR Basketball.
 
-Already have Playtest 1? Install this one over it.
+Already have an older playtest? Install this one over it.
 
 Clear about 2 × 2 m around you. You will swing your arms.
 
@@ -60,7 +60,8 @@ After you stop a clip the game pauses and builds the video. Keep the headset on 
 4. Any stutter, on which court, and where were you standing?
 5. Lay-ups: do they go where you meant?
 6. Clips: did recording and saving work?
-7. The one thing you would fix first.
+7. Wardrobe: does anything clip through or look wrong on you? A screenshot helps.
+8. The one thing you would fix first.
 
 Send it to me on TikTok, a clip helps a lot.
 
@@ -84,7 +85,7 @@ Send it to me on TikTok, a clip helps a lot.
 - **Вращение мяча.** Кисть и пальцы закручивают мяч, это меняет полёт и отскок от щита.
 - **Запись клипов прямо в игре.** Видео с рыбьим глазом сразу попадает в галерею шлема.
 - **Сетка из цепи и стеклянный щит** звучат по-разному в зависимости от силы удара.
-- **Гардероб.** Худи, цепи, маски, наушники, кроссовки. Зеркало стоит у шкафчика.
+- **Свой игрок.** Три телосложения, татуировки, домашняя и выездная форма 20 команд, пуховики, шапки, маски, очки. Две новые пары обуви, у каждой пять расцветок. Можно играть и без футболки. Зеркало стоит у шкафчика.
 
 **Установка.** Нужны Quest 3, кабель USB-C и компьютер.
 
@@ -94,7 +95,7 @@ Send it to me on TikTok, a clip helps a lot.
 4. Перетащи APK в Meta Quest Developer Hub или SideQuest.
 5. В шлеме: Библиотека → Неизвестные источники → FR Basketball.
 
-Если уже стоит Playtest 1, ставь эту сборку поверх.
+Если уже стоит старая сборка, ставь эту поверх.
 
 Освободи вокруг себя примерно 2 × 2 м, руками придётся махать.
 
@@ -120,6 +121,6 @@ Send it to me on TikTok, a clip helps a lot.
 
 После остановки клипа игра встаёт на паузу и собирает видео. Не снимай шлем, пока не появится надпись, что клип сохранён. Клипы лежат в `Movies/FR Basketball`, каждый до 5 минут.
 
-**Что рассказать после игры:** легко ли забивать данки и висеть, какой хват удобнее, а какой нет, летят ли лэйапы туда, куда хотел, сохраняются ли клипы, не укачивало ли, где и на какой площадке тормозило и что исправить первым. Пиши в TikTok, клип очень поможет.
+**Что рассказать после игры:** легко ли забивать данки и висеть, какой хват удобнее, а какой нет, летят ли лэйапы туда, куда хотел, сохраняются ли клипы, не торчит ли что-то из одежды, не укачивало ли, где и на какой площадке тормозило и что исправить первым. Пиши в TikTok, клип очень поможет.
 
 © 2026 deadeye. Все права защищены. Сборка только для теста: не перезаливай, не продавай, не изменяй и не выдавай за свою. Снимать и выкладывать геймплей можно, только не убирай водяной знак.
