@@ -2,7 +2,7 @@
 
 Copyright © 2026 deadeye. All rights reserved.
 
-This is not open source software. You may install the build on your own headset to test it, and you may record and publish gameplay with the watermark visible.
+This is not open source software. You may install the build on your own headset to test it, and you may record and publish gameplay with the watermark visible, as long as you tag TikTok [@deadeye_fr_ball](https://www.tiktok.com/@deadeye_fr_ball) in every post.
 
 Without written permission from deadeye you may not:
 

@@ -20,6 +20,8 @@ A streetball game for Meta Quest 3. This is an early build: three courts, free p
 
 You need a Quest 3, a USB-C cable and a computer.
 
+> **On Quest 2?** You can play, but the game is made for Quest 3 and hasn't been tested on Quest 2. Expect lag and stutters. **If they make you feel sick or dizzy, you must stop playing immediately** and take the headset off.
+
 1. Turn on Developer Mode for your headset in the Meta Horizon phone app (headset settings). Meta asks for a free developer account first.
 2. Download `FRBasketball-playtest.apk` from [Releases](../../releases/latest).
 3. Connect the headset, put it on and allow USB debugging.
@@ -73,7 +75,9 @@ Send it to me on TikTok, a clip helps a lot.
 
 ## Rules
 
-© 2026 deadeye. All rights reserved. This build is for testing only: please don't re-upload it, sell it, modify it or pass it off as your own. Recording and posting gameplay is welcome, just keep the watermark visible. Details in [LICENSE.md](LICENSE.md), third-party assets in [CREDITS.md](CREDITS.md).
+**Posting videos?** You're welcome to, but you must tag my TikTok [@deadeye_fr_ball](https://www.tiktok.com/@deadeye_fr_ball) in every post and keep the watermark visible.
+
+© 2026 deadeye. All rights reserved. This build is for testing only: please don't re-upload it, sell it, modify it or pass it off as your own. Details in [LICENSE.md](LICENSE.md), third-party assets in [CREDITS.md](CREDITS.md).
 
 ---
 
@@ -94,6 +98,8 @@ Send it to me on TikTok, a clip helps a lot.
 - **Свой игрок.** Три телосложения, татуировки, домашняя и выездная форма 20 команд, пуховики, шапки, маски, очки. Две новые пары обуви, у каждой пять расцветок. Можно играть и без футболки. Зеркало стоит у шкафчика.
 
 **Установка.** Нужны Quest 3, кабель USB-C и компьютер.
+
+> **У тебя Quest 2?** Играть можно, но игра сделана для Quest 3 и на Quest 2 не проверялась. Возможны лаги и статтеры. **Если от них становится плохо или кружится голова, ты обязан немедленно прекратить игру** и снять шлем.
 
 1. Включи режим разработчика в приложении Meta Horizon на телефоне (настройки шлема). Meta сначала попросит бесплатный аккаунт разработчика.
 2. Скачай `FRBasketball-playtest.apk` из [Releases](../../releases/latest).
@@ -131,4 +137,6 @@ Send it to me on TikTok, a clip helps a lot.
 
 **Что рассказать после игры:** легко ли забивать данки и висеть, какой хват удобнее, а какой нет, летят ли лэйапы туда, куда хотел, сохраняются ли клипы, не торчит ли что-то из одежды, не укачивало ли, где и на какой площадке тормозило и что исправить первым. Пиши в TikTok, клип очень поможет.
 
-© 2026 deadeye. Все права защищены. Сборка только для теста: не перезаливай, не продавай, не изменяй и не выдавай за свою. Снимать и выкладывать геймплей можно, только не убирай водяной знак.
+**Выкладываешь видео?** Это можно, но в каждом посте обязательно отметь мой TikTok [@deadeye_fr_ball](https://www.tiktok.com/@deadeye_fr_ball) и не убирай водяной знак.
+
+© 2026 deadeye. Все права защищены. Сборка только для теста: не перезаливай, не продавай, не изменяй и не выдавай за свою.
