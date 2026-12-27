@@ -2,7 +2,7 @@
 
 A streetball game for Meta Quest 3. This is an early build: three courts, free play. Built by one person, so your feedback really changes the game.
 
-**[Download the APK](../../releases/latest)** · [Инструкция на русском](#на-русском)
+**Testers only:** the download link comes from the bot in our Discord, type `/download` · [Инструкция на русском](#на-русском)
 
 ## What to try
 
@@ -32,7 +32,7 @@ You need a Quest 3, a USB-C cable and a computer. [No computer?](#no-computer)
 > **On Quest 2?** You can play, but the game is made for Quest 3 and hasn't been tested on Quest 2. Expect lag and stutters. **If they make you feel sick or dizzy, you must stop playing immediately** and take the headset off.
 
 1. **Check that Developer Mode is ON** (see above).
-2. Download `FRBasketball-playtest.apk` from [Releases](../../releases/latest).
+2. Download `FRBasketball-playtest.apk` with the link from `/download` in our Discord.
 3. Install **[SideQuest](https://sidequestvr.com/setup-howto)** on your computer. Take the **Advanced Installer**, the Easy one can't install files from your computer.
 4. Connect the headset with the cable, put it on and allow USB debugging (**Always allow from this computer**).
 5. Open SideQuest. The dot in the top left corner should be **green**, that means the headset is connected.
@@ -49,7 +49,7 @@ You need a Quest 3, a USB-C cable and a computer. [No computer?](#no-computer)
 
 **From an Android phone (try this first).** You need a USB-C to USB-C cable that can transfer data.
 
-1. On the phone, download `FRBasketball-playtest.apk` from [Releases](../../releases/latest). Leave it in the **Download** folder.
+1. On the phone, download `FRBasketball-playtest.apk` with the link from `/download` in our Discord. Leave it in the **Download** folder.
 2. Install **[Bugjaeger](https://play.google.com/store/apps/details?id=eu.sisik.hackendebug)** from Google Play. It's free.
 3. Open Bugjaeger and connect the phone to the headset with the cable. Let the app use the USB device.
 4. Put the headset on and allow USB debugging (**Always allow from this computer**).
@@ -60,7 +60,7 @@ Phone doesn't see the headset? Try another cable, and look for an **OTG** switch
 
 **Right on the headset (or if you have an iPhone).** This may not work on every headset: Meta sometimes blocks apps that can install files.
 
-1. In the headset browser, open `github.com/dev-deadeye/fr-basketball-playtest/releases` and download the APK.
+1. In the headset browser, log in to Discord, type `/download` in `#get-code` and open the link.
 2. Get **AnExplorer** from the Meta Horizon Store on the headset.
 3. Open AnExplorer, allow access to files, go to **Download** and tap the APK. The system **Files** app opens, tap the APK there again.
 4. Confirm the install. Then Library → Unknown Sources → FR Basketball.
@@ -73,7 +73,7 @@ Have Playtest 1, 2 or 3? Uninstall it first, the new one won't install over it. 
 
 ## Get your code
 
-The playtest is invite only. On first launch the game shows a 4-character number. Send it to me on TikTok and I'll send you a 6-digit code. You enter it once and it works only on that headset.
+The playtest is invite only. On first launch the game shows a 4-character number. Type `/code` with that number in our Discord and the bot gives you a 6-digit code. You enter it once and it works only on that headset.
 
 You need Wi-Fi for the first launch. After that the game runs offline for up to 3 days at a time. To check access, the game sends me your headset model and an anonymous ID made from it.
 
@@ -152,7 +152,7 @@ Send it to me on TikTok, a clip helps a lot.
 > **У тебя Quest 2?** Играть можно, но игра сделана для Quest 3 и на Quest 2 не проверялась. Возможны лаги и статтеры. **Если от них становится плохо или кружится голова, ты обязан немедленно прекратить игру** и снять шлем.
 
 1. **Проверь, что режим разработчика включён** (см. выше).
-2. Скачай `FRBasketball-playtest.apk` из [Releases](../../releases/latest).
+2. Скачай `FRBasketball-playtest.apk` по ссылке от бота: команда `/download` в нашем Discord.
 3. Установи на компьютер **[SideQuest](https://sidequestvr.com/setup-howto)**. Нужен **Advanced Installer**: Easy не умеет ставить файлы с компьютера.
 4. Подключи шлем кабелем, надень его и разреши отладку по USB (**Всегда разрешать с этого компьютера**).
 5. Открой SideQuest. Точка в левом верхнем углу должна быть **зелёной**, значит, шлем подключён.
@@ -169,7 +169,7 @@ Send it to me on TikTok, a clip helps a lot.
 
 **С телефона на Android (начни с этого).** Нужен кабель USB-C — USB-C, который передаёт данные.
 
-1. Скачай на телефон `FRBasketball-playtest.apk` из [Releases](../../releases/latest). Оставь его в папке **Download** (Загрузки).
+1. Скачай на телефон `FRBasketball-playtest.apk` по ссылке от бота: команда `/download` в нашем Discord. Оставь его в папке **Download** (Загрузки).
 2. Установи **[Bugjaeger](https://play.google.com/store/apps/details?id=eu.sisik.hackendebug)** из Google Play. Это бесплатно.
 3. Открой Bugjaeger и соедини телефон со шлемом кабелем. Разреши приложению доступ к USB-устройству.
 4. Надень шлем и разреши отладку по USB (**Всегда разрешать с этого компьютера**).
@@ -180,7 +180,7 @@ Send it to me on TikTok, a clip helps a lot.
 
 **Прямо со шлема (или если у тебя iPhone).** Может сработать не у всех: Meta иногда закрывает приложениям установку файлов.
 
-1. В браузере шлема открой `github.com/dev-deadeye/fr-basketball-playtest/releases` и скачай APK.
+1. В браузере шлема зайди в Discord, набери `/download` в `#get-code` и открой ссылку.
 2. Установи на шлем **AnExplorer** из магазина Meta Horizon Store.
 3. Открой AnExplorer, разреши доступ к файлам, зайди в **Download** и нажми на APK. Откроется системное приложение **Files** (Файлы), нажми на APK ещё раз там.
 4. Подтверди установку. Дальше Библиотека → Неизвестные источники → FR Basketball.
@@ -191,7 +191,7 @@ Send it to me on TikTok, a clip helps a lot.
 
 Стоит Playtest 1, 2 или 3? Сначала удали её, поверх новая не встанет. Сохранённые образы и настройки сбросятся, клипы в галерее останутся.
 
-**Код доступа.** Тест закрытый. При первом запуске игра покажет номер из 4 знаков. Пришли его мне в TikTok, и я дам код из 6 цифр. Он вводится один раз и работает только на этом шлеме. Для первого запуска нужен Wi-Fi, потом без интернета можно играть до 3 дней подряд. Для проверки доступа игра отправляет мне модель шлема и его обезличенный номер.
+**Код доступа.** Тест закрытый. При первом запуске игра покажет номер из 4 знаков. Набери `/code` с этим номером в нашем Discord, и бот даст код из 6 цифр. Он вводится один раз и работает только на этом шлеме. Для первого запуска нужен Wi-Fi, потом без интернета можно играть до 3 дней подряд. Для проверки доступа игра отправляет мне модель шлема и его обезличенный номер.
 
 Освободи вокруг себя примерно 2 × 2 м, руками придётся махать.
 
