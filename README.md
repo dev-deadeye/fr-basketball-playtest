@@ -27,9 +27,25 @@ A streetball game for Meta Quest 3. This is an early build: three courts, free p
 >
 > Meta allows Developer Mode only for accounts 18 and older.
 
-You need a Quest 3, a USB-C cable and a computer. [No computer?](#no-computer)
+You need a Quest 3 with Developer Mode ON. No computer needed.
+
+### Right on the headset (try this first)
+
+The file is about 770 MB, so use Wi-Fi and keep 2–3 GB free on the headset.
+
+1. In the headset browser, log in to Discord, type `/download` in `#get-code` and open the link.
+2. When the download is done, open the APK file and confirm the install.
+3. Library → Unknown Sources → FR Basketball.
+
+**The file won't open?** Get **AnExplorer** from the Meta Horizon Store on the headset. Open it, allow access to files, go to **Download** and tap the APK. The system **Files** app opens, tap the APK there again.
+
+**Install window is blank or never shows up?** Meta sometimes blocks this. Use a computer or an Android phone, both ways are below.
 
 > **On Quest 2?** You can play, but the game is made for Quest 3 and hasn't been tested on Quest 2. Expect lag and stutters. **If they make you feel sick or dizzy, you must stop playing immediately** and take the headset off.
+
+### With a computer
+
+You need a USB-C cable.
 
 1. **Check that Developer Mode is ON** (see above).
 2. Download `FRBasketball-playtest.apk` with the link from `/download` in our Discord.
@@ -47,7 +63,7 @@ You need a Quest 3, a USB-C cable and a computer. [No computer?](#no-computer)
 
 **Developer Mode must be ON here too** (see above), you can set it up from your phone. The file is about 770 MB, so use Wi-Fi and keep 2–3 GB free on the headset.
 
-**From an Android phone (try this first).** You need a USB-C to USB-C cable that can transfer data.
+**From an Android phone.** You need a USB-C to USB-C cable that can transfer data.
 
 1. On the phone, download `FRBasketball-playtest.apk` with the link from `/download` in our Discord. Leave it in the **Download** folder.
 2. Install **[Bugjaeger](https://play.google.com/store/apps/details?id=eu.sisik.hackendebug)** from Google Play. It's free.
@@ -57,15 +73,6 @@ You need a Quest 3, a USB-C cable and a computer. [No computer?](#no-computer)
 6. Wait until it's done. In the headset: Library → Unknown Sources → FR Basketball.
 
 Phone doesn't see the headset? Try another cable, and look for an **OTG** switch in the phone settings.
-
-**Right on the headset (or if you have an iPhone).** This may not work on every headset: Meta sometimes blocks apps that can install files.
-
-1. In the headset browser, log in to Discord, type `/download` in `#get-code` and open the link.
-2. Get **AnExplorer** from the Meta Horizon Store on the headset.
-3. Open AnExplorer, allow access to files, go to **Download** and tap the APK. The system **Files** app opens, tap the APK there again.
-4. Confirm the install. Then Library → Unknown Sources → FR Basketball.
-
-If the install window is blank or never shows up, use the phone or a friend's computer.
 
 ### Updating
 
